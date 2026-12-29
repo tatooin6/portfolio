@@ -7,7 +7,7 @@ const Experience = () => {
   const milestones: Milestone[] = experienceData.map((item) => ({
     ...item,
     startDate: new Date(item.startDate),
-    endDate: new Date(item.endDate),
+    endDate: item.endDate ? new Date(item.endDate) : null,
   }));
 
   return (

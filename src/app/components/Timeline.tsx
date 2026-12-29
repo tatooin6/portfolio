@@ -2,11 +2,13 @@ import MilestoneItem from "./MilestoneItem";
 
 export interface Milestone {
   startDate: Date;
-  endDate: string | Date | null;
+  endDate: Date | null;
   title: string;
   company?: string;
+  companyFullName?: string;
   summary: string;
   extendedDescription?: string;
+  technologies?: string[];
 }
 
 const Timeline = ({ milestones }: { milestones: Milestone[] }) => {
@@ -17,7 +19,7 @@ const Timeline = ({ milestones }: { milestones: Milestone[] }) => {
       <ol className="relative border-s border-theme-border/70">
         {milestones.map((milestone, index) => (
           <MilestoneItem
-            key={milestone.startDate.toString()}
+            key={`${milestone.startDate.getTime()}-${milestone.company}-${milestone.title}`}
             milestone={milestone}
             isLast={index === milestones.length - 1}
           />
