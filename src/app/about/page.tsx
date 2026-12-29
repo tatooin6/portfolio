@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useState, useSyncExternalStore } from "react";
+import Link from "next/link";
 
 import {
   BiLogoTypescript,
@@ -9,7 +10,20 @@ import {
   BiLogoHtml5,
   BiLogoCss3,
 } from "react-icons/bi";
-import { TbBrandCSharp } from "react-icons/tb";
+import {
+  TbApi,
+  TbBrandAzure,
+  TbBrandCSharp,
+  TbChecklist,
+  TbCode,
+  TbDatabase,
+  TbDatabaseCog,
+  TbFlask,
+  TbLayout,
+  TbComponents,
+  TbShieldCheck,
+  TbSql,
+} from "react-icons/tb";
 import {
   RiReactjsFill,
   RiNextjsFill,
@@ -17,6 +31,16 @@ import {
   RiTailwindCssFill,
 } from "react-icons/ri";
 import {
+  SiAngular,
+  SiApachekafka,
+  SiBlazor,
+  SiExpress,
+  SiK6,
+  SiKubernetes,
+  SiLinux,
+  SiRedis,
+  SiSelenium,
+  SiSocketdotio,
   SiDotnet,
   SiMysql,
   SiPostgresql,
@@ -34,11 +58,23 @@ import { DiAtom } from "react-icons/di";
 import { MdOutlineDesignServices } from "react-icons/md";
 import { FaGitAlt } from "react-icons/fa";
 
+import experienceData from "@/app/content/experience.json";
+import { calculateProfessionalExperience } from "@/utils/professionalExperience";
 import Icon from "../components/common/Icon";
 import Badge, { badgeColor } from "../components/common/Badge";
 
+function subscribeToDateChange(refresh: () => void) {
+  const timer = window.setInterval(refresh, 86_400_000);
+  return () => window.clearInterval(timer);
+}
+
 const About = () => {
   const [isExpanded, setIsExpanded] = useState(false);
+  const experience = useSyncExternalStore(
+    subscribeToDateChange,
+    () => calculateProfessionalExperience(experienceData),
+    () => "5+ years",
+  );
 
   useEffect(() => {
     const mediaQuery = window.matchMedia("(min-width: 1024px)");
@@ -66,15 +102,13 @@ const About = () => {
             A curious mind, a builder and a lifelong learner
           </h2>
           <p className="text-lg leading-relaxed text-theme-text">
-            With a background in teaching ands years of experience in software
-            development, I've found a way to enjoy creating impactful solutions.
-            Whether I'm crafting interfaces, writing some APIs, or exploring
-            new tech stuff around,{" "}
+            With a background in teaching and professional software development,
+            I&apos;ve found a way to combine curiosity, creativity, and engineering
+            to build meaningful solutions. Whether I&apos;m crafting user interfaces,
+            designing backend services, or exploring emerging technologies,{" "}
             <strong className="text-theme-accent">
               I bring heart and logic to the work I do.
             </strong>
-            {" "}Learn about my journey, the lessons I&apos;ve learned, and some of
-            my goals.
           </p>
         </div>
 
@@ -83,49 +117,54 @@ const About = () => {
             <h1 className="pb-6 pt-8 text-xl text-theme-accent">Get to know me</h1>
             <div
               className={`relative overflow-hidden transition-all duration-300 ${
-isExpanded ? "max-h-full" : "max-h-40"
-}`}
+                isExpanded ? "max-h-full" : "max-h-40"
+              }`}
             >
               <p>
-                Hi there! my name is Antonio Pantoja, but people also known me as Tato. I hold a
-                degree in Computer Science that I obtained in my city, La Paz, Bolivia, and have over <strong>5{" "}</strong>
-                years of{" "}
+                Hi there! My name is Antonio Pantoja, but most people know me as Tato.
+                I hold a degree in Computer Science from La Paz, Bolivia, and have{" "}
+                <strong>{experience}</strong> of professional{" "}
                 <a
                   href="/experience"
                   className="text-theme-primary underline-offset-4 hover:underline"
                 >
-                  experience as a Full Stack Web Developer.
-                </a>
-                {" "}Throughout my
-                career, I&apos;ve been part of diverse projects, from geospatial
-                platforms to low-code frameworks, which have strengthened my skills
-                in both frontend and backend development.
+                  experience in software development.
+                </a>{" "}
+                Throughout my career, I&apos;ve contributed to projects across
+                telecommunications, banking, digital government, geospatial platforms,
+                and low-code frameworks, strengthening my frontend and backend skills.
               </p>
               <p className="mt-4">
-                My main focus lies in frontend development, where I enjoy creating
-                intuitive and efficient user interfaces, especially using ReactJS
-                and TypeScript. However, I also have robust experience in backend
-                development with .NET Core with C#, and NestJS with NodeJS, and I&apos;ve also worked on
-                solutions involving Python and Docker.
+                I work across the full software development stack, with a strong
+                background in React, Next.js, and TypeScript, as well as backend
+                development with Node.js, Express, NestJS, and C#/.NET Core.
               </p>
               <p className="mt-4">
-                Besides coding, I&apos;m passionate about sharing knowledge. With
-                experience as an educator and mentor, I enjoy teaching and
-                contributing to the Web Development Community. Check out the{" "}
-                <a
+                My recent experience includes microservices, REST APIs, enterprise
+                integrations, event-driven systems with Kafka, Redis/Valkey caching,
+                automated testing, software security, and containerized deployments.
+              </p>
+              <p className="mt-4">
+                I&apos;m also exploring agentic software engineering and AI-assisted
+                development workflows, with an emphasis on clear specifications,
+                context engineering, code quality, automated testing, and human validation.
+              </p>
+              <p className="mt-4">
+                As an educator and mentor, I enjoy teaching and sharing what I learn
+                with the web development community. Visit my{" "}
+                <Link
                   href="/blog"
                   className="text-theme-primary underline-offset-4 hover:underline"
                 >
-                  Blog Section
-                </a>
-                {" "}of this web page for tips, tutorials, and insights that might
-                help you or spark new ideas.
+                  blog
+                </Link>{" "}
+                for tips, tutorials, and ideas to explore in your own projects.
               </p>
               <p className="mt-4">
-                Currently, I&apos;m open to job opportunities where I can apply my
-                skills, contribute meaningfully, and continue growing
-                professionally. If you believe I can add value to your team, feel
-                free to reach out. I&apos;d love to connect!
+                I&apos;m open to new professional opportunities, particularly remote
+                roles and collaborations with international teams, where I can
+                contribute my full-stack development experience and continue growing
+                as a software engineer. Feel free to get in touch. I&apos;d love to connect!
               </p>
               {!isExpanded && (
                 <div className="pointer-events-none absolute bottom-0 left-0 h-16 w-full bg-gradient-to-t from-theme-surface to-transparent"></div>
@@ -146,10 +185,11 @@ isExpanded ? "max-h-full" : "max-h-40"
             <div>
               <Badge tag="Languages" color={badgeColor.red} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={BiLogoJavascript} description="Javascript" />
-                <Icon icon={BiLogoTypescript} description="Typescript" />
+                <Icon icon={BiLogoJavascript} description="JavaScript" />
+                <Icon icon={BiLogoTypescript} description="TypeScript" />
                 <Icon icon={TbBrandCSharp} description="C#" />
                 <Icon icon={BiLogoPython} description="Python" />
+                <Icon icon={TbSql} description="SQL" />
                 <Icon icon={BiLogoHtml5} description="HTML5" />
                 <Icon icon={BiLogoCss3} description="CSS3" />
               </div>
@@ -158,21 +198,38 @@ isExpanded ? "max-h-full" : "max-h-40"
             <div className="mt-6">
               <Badge tag="Frameworks & Libraries" color={badgeColor.purple} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={RiReactjsFill} description="ReactJS" />
-                <Icon icon={RiNextjsFill} description="NextJS" />
+                <Icon icon={RiReactjsFill} description="React" />
+                <Icon icon={RiNextjsFill} description="Next.js" />
+                <Icon icon={SiAngular} description="Angular" />
+                <Icon icon={RiNodejsFill} description="Node.js" />
+                <Icon icon={SiExpress} description="Express.js" />
                 <Icon icon={SiNestjs} description="NestJS" />
-                <Icon icon={RiNodejsFill} description="NodeJS" />
                 <Icon icon={SiDotnet} description=".NET Core" />
-                <Icon icon={RiTailwindCssFill} description="TailwindCSS" />
+                <Icon icon={TbLayout} description="ASP.NET MVC" />
+                <Icon icon={SiBlazor} description="Blazor" />
+                <Icon icon={TbComponents} description="MudBlazor" />
+                <Icon icon={RiTailwindCssFill} description="Tailwind CSS" />
               </div>
             </div>
 
             <div className="mt-6">
-              <Badge tag="Databases" color={badgeColor.yellow} />
+              <Badge tag="Databases & Caching" color={badgeColor.yellow} />
               <div className="flex flex-wrap gap-2 mt-2">
                 <Icon icon={SiPostgresql} description="PostgreSQL" />
                 <Icon icon={SiMysql} description="MySQL" />
                 <Icon icon={SiMongodb} description="MongoDB" />
+                <Icon icon={TbDatabase} description="SQL Server" />
+                <Icon icon={SiRedis} description="Redis" />
+                <Icon icon={TbDatabaseCog} description="Valkey" />
+              </div>
+            </div>
+
+            <div className="mt-6">
+              <Badge tag="Messaging & Integration" color={badgeColor.pink} />
+              <div className="flex flex-wrap gap-2 mt-2">
+                <Icon icon={SiApachekafka} description="Apache Kafka" />
+                <Icon icon={TbApi} description="REST APIs" />
+                <Icon icon={SiSocketdotio} description="Socket.IO" />
               </div>
             </div>
 
@@ -180,9 +237,24 @@ isExpanded ? "max-h-full" : "max-h-40"
               <Badge tag="Cloud & DevOps" color={badgeColor.indigo} />
               <div className="flex flex-wrap gap-2 mt-2">
                 <Icon icon={SiDocker} description="Docker" />
+                <Icon icon={SiKubernetes} description="Kubernetes" />
+                <Icon icon={SiLinux} description="Linux" />
+                <Icon icon={TbBrandAzure} description="Microsoft Azure" />
                 <Icon icon={VscAzureDevops} description="Azure DevOps" />
-                <Icon icon={IoLogoGitlab} description="Gitlab CI/CD Pipelines" />
+                <Icon icon={IoLogoGitlab} description="GitLab CI/CD" />
                 <Icon icon={IoLogoGithub} description="GitHub" />
+              </div>
+            </div>
+
+            <div className="mt-6">
+              <Badge tag="Testing & Software Quality" color={badgeColor.gray} />
+              <div className="flex flex-wrap gap-2 mt-2">
+                <Icon icon={SiSelenium} description="Selenium" />
+                <Icon icon={SiK6} description="k6" />
+                <Icon icon={TbChecklist} description="Automated Testing" />
+                <Icon icon={TbFlask} description="Test-Driven Development (TDD)" />
+                <Icon icon={TbShieldCheck} description="Software Security" />
+                <Icon icon={TbCode} description="Clean Code" />
               </div>
             </div>
 
@@ -201,7 +273,7 @@ isExpanded ? "max-h-full" : "max-h-40"
                 <Icon icon={FaGitAlt} description="Git" />
                 <Icon icon={SiSourcetree} description="SourceTree" />
                 <Icon icon={SiSap} description="SAP Business One" />
-                <Icon icon={SiGnubash} description="Bash Scripts" />
+                <Icon icon={SiGnubash} description="Bash" />
               </div>
             </div>
           </div>

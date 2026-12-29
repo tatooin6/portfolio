@@ -1,42 +1,58 @@
 [
   {
+    "startDate": "2026-10-05",
+    "endDate": null,
+    "title": "Backend Software Developer (Contractor)",
+    "company": "MYAPPS S.R.L.",
+    "summary": "Developing and maintaining backend microservices, REST APIs, and enterprise integrations for telecommunications systems.",
+    "extendedDescription": "Developing and maintaining Node.js and Express microservices for telecommunications platforms. Implementing backend integrations, Redis/Valkey caching, and Kafka-based event processing. Performing automated testing and load testing with k6, addressing software security vulnerabilities, and supporting CI/CD deployment workflows in containerized environments."
+  },
+  {
+    "startDate": "2026-08-01",
+    "endDate": "2026-09-30",
+    "title": "Senior Software Developer",
+    "company": "Grupo SGS",
+    "summary": "Developed backend services and maintained enterprise banking applications using C#, .NET Core, and SQL Server.",
+    "extendedDescription": "Developed REST APIs with C# and .NET Core for Banco de Crédito (BCP) banking applications. Implemented new features, resolved software defects, and maintained existing applications backed by SQL Server. Contributed to projects using ASP.NET MVC and Blazor, with frontend interfaces built using MudBlazor. Primarily focused on backend development while collaborating on full-stack application improvements."
+  },
+  {
     "startDate": "2025-06-23",
     "endDate": "2025-12-22",
-    "title": "Full-Stack Developer",
-    "company": "AGETIC (Agencia de Gobierno Electr\u00F3nico y Tecnolog\u00EDas de Informaci\u00F3n y Comunicaci\u00F3n)",
-    "summary": "Developing digital government platforms and modernizing public services through scalable web applications.",
-    "extendedDescription": "Designing and developing digital platforms using Next.js, NestJS, PostgreSQL, and Docker to support e-government initiatives. Implementing secure authentication flows and multi-tenant architectures to serve diverse institutions. Contributing to microservices architecture and CI/CD pipelines to ensure scalability, maintainability, and reliability across systems. Collaborating with multidisciplinary teams to align technical solutions with public administration needs."
+    "title": "Software Developer (Contractor)",
+    "company": "AGETIC (Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación)",
+    "summary": "Developed full-stack applications for digital government platforms using TypeScript, Next.js, and NestJS.",
+    "extendedDescription": "Built microservices and REST APIs, implemented secure authentication, and designed multi-tenant architectures for public institutions. Worked with PostgreSQL, Docker, and Debian 13 and contributed to CI/CD pipelines. Collaborated with multidisciplinary teams to meet public administration needs."
   },
   {
     "startDate": "2024-08-01",
     "endDate": "2024-11-30",
     "title": "Full-Stack Developer",
     "company": "Agencia Boliviana Espacial (Bolivian Space Agency)",
-    "summary": "Developed geospatial platforms and satellite data visualization tools using modern web technologies.",
-    "extendedDescription": "Implemented a geospatial platform using Angular 12 and NodeJS, optimizing urban planning and decision-making processes. Developed tools for visualizing satellite data with ReactJS and managed Geoserver instances for publishing images and layers. Automated satellite image downloads with Bash and Python, deploying scripts using Docker."
+    "summary": "Developed geospatial applications and satellite data visualization tools.",
+    "extendedDescription": "Built an Angular 12 and Node.js platform for urban planning and decision-making. Used TypeScript, Next.js, React, and PostgreSQL to develop geospatial tools. Implemented data processing pipelines, published imagery and layers with GeoServer, and automated satellite image downloads with Bash and Python in Docker. Contributed to testing and CI/CD practices."
   },
   {
     "startDate": "2021-07-01",
     "endDate": "2024-01-31",
     "title": "Core Developer of Low-Code Framework",
     "company": "Jalasoft",
-    "summary": "Contributed to building and maintaining a low-code framework, enabling simplified software creation.",
-    "extendedDescription": "Developed and maintained a low-code framework using TypeScript, KnockoutJS, and KendoUI to facilitate software creation without advanced technical knowledge. Implemented automated testing with C#, Selenium, and .NET Core in a SCRUM environment. Managed versioning and CI/CD pipelines using Git and Azure DevOps."
+    "summary": "Developed and maintained a low-code framework for building applications with minimal coding.",
+    "extendedDescription": "Worked on the framework’s architecture using TypeScript, KnockoutJS, and Kendo UI. Implemented automated tests with C#, Selenium, and .NET Core in a Scrum team. Used Microsoft Azure, Git, and Azure DevOps to support version control and CI/CD workflows."
   },
   {
     "startDate": "2021-04-01",
     "endDate": "2021-07-31",
     "title": "Frontend Developer for Interview Management Platform",
     "company": "Jalasoft",
-    "summary": "Led the frontend development of an interview management platform leveraging modern React techniques.",
-    "extendedDescription": "Led the frontend development of a platform for managing technical interviews using ReactJS and Redux. Implemented advanced routing, atomic design principles, and automated deployment on a VPS using Docker and GitLab CI/CD. Designed and developed REST APIs for proof of concept and contributed to the global UI/UX design."
+    "summary": "Led frontend development for an online assessment and technical interview platform.",
+    "extendedDescription": "Built interfaces with React, TypeScript, and Redux and contributed to the UI/UX design. Applied atomic design principles, implemented routing, and developed proof-of-concept REST APIs. Worked with MongoDB and automated deployment to a VPS using Docker and GitLab CI/CD."
   },
   {
     "startDate": "2019-09-01",
     "endDate": "2020-12-31",
     "title": "POS System Developer",
-    "company": "Exxis",
-    "summary": "Collaborated on developing a POS system integrated with SAP Business One for ERP simplification.",
-    "extendedDescription": "Developed a POS system integrated with SAP Business One, simplifying ERP operations for non-experienced users. Implemented RESTful APIs using PHP (Yii framework) to ensure efficient backend communication."
+    "company": "Exxis-Group",
+    "summary": "Developed ERP modules and internal applications, including a POS system integrated with SAP Business One.",
+    "extendedDescription": "Implemented new features and maintained existing modules using JavaScript, .NET Core, and MySQL. Built REST APIs with PHP and the Yii framework to simplify ERP workflows for users with limited technical experience."
   }
 ]

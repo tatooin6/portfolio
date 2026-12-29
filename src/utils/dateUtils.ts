@@ -15,12 +15,12 @@ const months: { [key: number]: string } = {
   11: "December",
 };
 
-function titleFormat(incomingDate: Milestone["endDate"]) {
+function titleFormat(incomingDate: Milestone["endDate"] | string) {
   if (!incomingDate) return "Present";
   const d =
     incomingDate instanceof Date ? incomingDate : new Date(incomingDate);
   if (isNaN(d.getTime())) return "-";
-  return `${months[d.getMonth()]} ${d.getFullYear()}`;
+  return `${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
 }
 
 function formatDate(date: Date): string {
