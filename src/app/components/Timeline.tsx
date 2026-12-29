@@ -5,8 +5,10 @@ export interface Milestone {
   endDate: Date | null;
   title: string;
   company?: string;
+  companyFullName?: string;
   summary: string;
   extendedDescription?: string;
+  technologies?: string[];
 }
 
 const Timeline = ({ milestones }: { milestones: Milestone[] }) => {

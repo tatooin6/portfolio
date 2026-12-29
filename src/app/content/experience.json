@@ -5,7 +5,19 @@
     "title": "Backend Software Developer (Contractor)",
     "company": "MYAPPS S.R.L.",
     "summary": "Developing and maintaining backend microservices, REST APIs, and enterprise integrations for telecommunications systems.",
-    "extendedDescription": "Developing and maintaining Node.js and Express microservices for telecommunications platforms. Implementing backend integrations, Redis/Valkey caching, and Kafka-based event processing. Performing automated testing and load testing with k6, addressing software security vulnerabilities, and supporting CI/CD deployment workflows in containerized environments."
+    "extendedDescription": "Developing and maintaining Node.js and Express microservices for telecommunications platforms. Implementing backend integrations, Redis/Valkey caching, and Kafka-based event processing. Performing automated testing and load testing with k6, addressing software security vulnerabilities, and supporting CI/CD deployment workflows in containerized environments.",
+    "technologies": [
+      "javascript",
+      "nodejs",
+      "express",
+      "kafka",
+      "redis",
+      "valkey",
+      "docker",
+      "kubernetes",
+      "k6",
+      "git"
+    ]
   },
   {
     "startDate": "2026-08-01",
@@ -13,23 +25,56 @@
     "title": "Senior Software Developer",
     "company": "Grupo SGS",
     "summary": "Developed backend services and maintained enterprise banking applications using C#, .NET Core, and SQL Server.",
-    "extendedDescription": "Developed REST APIs with C# and .NET Core for Banco de Crédito (BCP) banking applications. Implemented new features, resolved software defects, and maintained existing applications backed by SQL Server. Contributed to projects using ASP.NET MVC and Blazor, with frontend interfaces built using MudBlazor. Primarily focused on backend development while collaborating on full-stack application improvements."
+    "extendedDescription": "Developed REST APIs with C# and .NET Core for Banco de Crédito (BCP) banking applications. Implemented new features, resolved software defects, and maintained existing applications backed by SQL Server. Contributed to projects using ASP.NET MVC and Blazor, with frontend interfaces built using MudBlazor. Primarily focused on backend development while collaborating on full-stack application improvements.",
+    "technologies": [
+      "csharp",
+      "dotnet",
+      "aspnetmvc",
+      "blazor",
+      "mudblazor",
+      "sqlserver"
+    ]
   },
   {
     "startDate": "2025-06-23",
     "endDate": "2025-12-22",
     "title": "Software Developer (Contractor)",
-    "company": "AGETIC (Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación)",
+    "company": "AGETIC",
+    "companyFullName": "Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación",
     "summary": "Developed full-stack applications for digital government platforms using TypeScript, Next.js, and NestJS.",
-    "extendedDescription": "Built microservices and REST APIs, implemented secure authentication, and designed multi-tenant architectures for public institutions. Worked with PostgreSQL, Docker, and Debian 13 and contributed to CI/CD pipelines. Collaborated with multidisciplinary teams to meet public administration needs."
+    "extendedDescription": "Built microservices and REST APIs, implemented secure authentication, and designed multi-tenant architectures for public institutions. Worked with PostgreSQL, Docker, and Debian 13 and contributed to CI/CD pipelines. Collaborated with multidisciplinary teams to meet public administration needs.",
+    "technologies": [
+      "typescript",
+      "react",
+      "nextjs",
+      "nestjs",
+      "postgresql",
+      "docker",
+      "linux",
+      "git"
+    ]
   },
   {
     "startDate": "2024-08-01",
     "endDate": "2024-11-30",
     "title": "Full-Stack Developer",
-    "company": "Agencia Boliviana Espacial (Bolivian Space Agency)",
+    "company": "ABE",
+    "companyFullName": "Agencia Boliviana Espacial (Bolivian Space Agency)",
     "summary": "Developed geospatial applications and satellite data visualization tools.",
-    "extendedDescription": "Built an Angular 12 and Node.js platform for urban planning and decision-making. Used TypeScript, Next.js, React, and PostgreSQL to develop geospatial tools. Implemented data processing pipelines, published imagery and layers with GeoServer, and automated satellite image downloads with Bash and Python in Docker. Contributed to testing and CI/CD practices."
+    "extendedDescription": "Built an Angular 12 and Node.js platform for urban planning and decision-making. Used TypeScript, Next.js, React, and PostgreSQL to develop geospatial tools. Implemented data processing pipelines, published imagery and layers with GeoServer, and automated satellite image downloads with Bash and Python in Docker. Contributed to testing and CI/CD practices.",
+    "technologies": [
+      "typescript",
+      "javascript",
+      "react",
+      "nextjs",
+      "angular",
+      "nodejs",
+      "postgresql",
+      "python",
+      "bash",
+      "geoserver",
+      "docker"
+    ]
   },
   {
     "startDate": "2021-07-01",
@@ -37,7 +82,17 @@
     "title": "Core Developer of Low-Code Framework",
     "company": "Jalasoft",
     "summary": "Developed and maintained a low-code framework for building applications with minimal coding.",
-    "extendedDescription": "Worked on the framework’s architecture using TypeScript, KnockoutJS, and Kendo UI. Implemented automated tests with C#, Selenium, and .NET Core in a Scrum team. Used Microsoft Azure, Git, and Azure DevOps to support version control and CI/CD workflows."
+    "extendedDescription": "Worked on the framework’s architecture using TypeScript, KnockoutJS, and Kendo UI. Implemented automated tests with C#, Selenium, and .NET Core in a Scrum team. Used Microsoft Azure, Git, and Azure DevOps to support version control and CI/CD workflows.",
+    "technologies": [
+      "typescript",
+      "knockoutjs",
+      "kendoui",
+      "csharp",
+      "dotnet",
+      "selenium",
+      "azuredevops",
+      "git"
+    ]
   },
   {
     "startDate": "2021-04-01",
@@ -45,7 +100,15 @@
     "title": "Frontend Developer for Interview Management Platform",
     "company": "Jalasoft",
     "summary": "Led frontend development for an online assessment and technical interview platform.",
-    "extendedDescription": "Built interfaces with React, TypeScript, and Redux and contributed to the UI/UX design. Applied atomic design principles, implemented routing, and developed proof-of-concept REST APIs. Worked with MongoDB and automated deployment to a VPS using Docker and GitLab CI/CD."
+    "extendedDescription": "Built interfaces with React, TypeScript, and Redux and contributed to the UI/UX design. Applied atomic design principles, implemented routing, and developed proof-of-concept REST APIs. Worked with MongoDB and automated deployment to a VPS using Docker and GitLab CI/CD.",
+    "technologies": [
+      "javascript",
+      "react",
+      "redux",
+      "docker",
+      "gitlab",
+      "git"
+    ]
   },
   {
     "startDate": "2019-09-01",
@@ -53,6 +116,15 @@
     "title": "POS System Developer",
     "company": "Exxis-Group",
     "summary": "Developed ERP modules and internal applications, including a POS system integrated with SAP Business One.",
-    "extendedDescription": "Implemented new features and maintained existing modules using JavaScript, .NET Core, and MySQL. Built REST APIs with PHP and the Yii framework to simplify ERP workflows for users with limited technical experience."
+    "extendedDescription": "Implemented new features and maintained existing modules using JavaScript, .NET Core, and MySQL. Built REST APIs with PHP and the Yii framework to simplify ERP workflows for users with limited technical experience.",
+    "technologies": [
+      "javascript",
+      "csharp",
+      "dotnet",
+      "php",
+      "yii",
+      "mysql",
+      "sap"
+    ]
   }
 ]

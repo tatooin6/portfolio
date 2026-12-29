@@ -3,9 +3,19 @@ import { IconType } from 'react-icons';
 interface IconProps {
     icon: IconType;
     description: string;
+    compact?: boolean;
 }
 
-const Icon = ({icon: IconComponent, description}: IconProps) => {
+const Icon = ({icon: IconComponent, description, compact}: IconProps) => {
+  if (compact) {
+    return (
+      <div className="flex w-20 flex-col items-center gap-1 text-center text-xs text-theme-muted">
+        <IconComponent className="text-[28px] text-theme-primary" aria-hidden="true" />
+        <span>{description}</span>
+      </div>
+    )
+  }
+
   return (
     <div className="relative group text-theme-primary">
         <IconComponent className='text-5xl' role="img" aria-label={description} />

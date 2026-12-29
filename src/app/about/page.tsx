@@ -3,61 +3,7 @@
 import React, { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 
-import {
-  BiLogoTypescript,
-  BiLogoJavascript,
-  BiLogoPython,
-  BiLogoHtml5,
-  BiLogoCss3,
-} from "react-icons/bi";
-import {
-  TbApi,
-  TbBrandAzure,
-  TbBrandCSharp,
-  TbChecklist,
-  TbCode,
-  TbDatabase,
-  TbDatabaseCog,
-  TbFlask,
-  TbLayout,
-  TbComponents,
-  TbShieldCheck,
-  TbSql,
-} from "react-icons/tb";
-import {
-  RiReactjsFill,
-  RiNextjsFill,
-  RiNodejsFill,
-  RiTailwindCssFill,
-} from "react-icons/ri";
-import {
-  SiAngular,
-  SiApachekafka,
-  SiBlazor,
-  SiExpress,
-  SiK6,
-  SiKubernetes,
-  SiLinux,
-  SiRedis,
-  SiSelenium,
-  SiSocketdotio,
-  SiDotnet,
-  SiMysql,
-  SiPostgresql,
-  SiNestjs,
-  SiMongodb,
-  SiDocker,
-  SiSourcetree,
-  SiSap,
-  SiGnubash,
-  SiFigma,
-} from "react-icons/si";
-import { VscAzureDevops } from "react-icons/vsc";
-import { IoLogoGitlab, IoLogoGithub } from "react-icons/io5";
-import { DiAtom } from "react-icons/di";
-import { MdOutlineDesignServices } from "react-icons/md";
-import { FaGitAlt } from "react-icons/fa";
-
+import { technologies } from "../components/common/technologies";
 import experienceData from "@/app/content/experience.json";
 import { calculateProfessionalExperience } from "@/utils/professionalExperience";
 import Icon from "../components/common/Icon";
@@ -185,95 +131,95 @@ const About = () => {
             <div>
               <Badge tag="Languages" color={badgeColor.red} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={BiLogoJavascript} description="JavaScript" />
-                <Icon icon={BiLogoTypescript} description="TypeScript" />
-                <Icon icon={TbBrandCSharp} description="C#" />
-                <Icon icon={BiLogoPython} description="Python" />
-                <Icon icon={TbSql} description="SQL" />
-                <Icon icon={BiLogoHtml5} description="HTML5" />
-                <Icon icon={BiLogoCss3} description="CSS3" />
+                <Icon {...technologies.javascript} />
+                <Icon {...technologies.typescript} />
+                <Icon {...technologies.csharp} />
+                <Icon {...technologies.python} />
+                <Icon {...technologies.sql} />
+                <Icon {...technologies.html5} />
+                <Icon {...technologies.css3} />
               </div>
             </div>
 
             <div className="mt-6">
               <Badge tag="Frameworks & Libraries" color={badgeColor.purple} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={RiReactjsFill} description="React" />
-                <Icon icon={RiNextjsFill} description="Next.js" />
-                <Icon icon={SiAngular} description="Angular" />
-                <Icon icon={RiNodejsFill} description="Node.js" />
-                <Icon icon={SiExpress} description="Express.js" />
-                <Icon icon={SiNestjs} description="NestJS" />
-                <Icon icon={SiDotnet} description=".NET Core" />
-                <Icon icon={TbLayout} description="ASP.NET MVC" />
-                <Icon icon={SiBlazor} description="Blazor" />
-                <Icon icon={TbComponents} description="MudBlazor" />
-                <Icon icon={RiTailwindCssFill} description="Tailwind CSS" />
+                <Icon {...technologies.react} />
+                <Icon {...technologies.nextjs} />
+                <Icon {...technologies.angular} />
+                <Icon {...technologies.nodejs} />
+                <Icon {...technologies.express} />
+                <Icon {...technologies.nestjs} />
+                <Icon {...technologies.dotnet} />
+                <Icon {...technologies.aspnetmvc} />
+                <Icon {...technologies.blazor} />
+                <Icon {...technologies.mudblazor} />
+                <Icon {...technologies.tailwindcss} />
               </div>
             </div>
 
             <div className="mt-6">
               <Badge tag="Databases & Caching" color={badgeColor.yellow} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={SiPostgresql} description="PostgreSQL" />
-                <Icon icon={SiMysql} description="MySQL" />
-                <Icon icon={SiMongodb} description="MongoDB" />
-                <Icon icon={TbDatabase} description="SQL Server" />
-                <Icon icon={SiRedis} description="Redis" />
-                <Icon icon={TbDatabaseCog} description="Valkey" />
+                <Icon {...technologies.postgresql} />
+                <Icon {...technologies.mysql} />
+                <Icon {...technologies.mongodb} />
+                <Icon {...technologies.sqlserver} />
+                <Icon {...technologies.redis} />
+                <Icon {...technologies.valkey} />
               </div>
             </div>
 
             <div className="mt-6">
               <Badge tag="Messaging & Integration" color={badgeColor.pink} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={SiApachekafka} description="Apache Kafka" />
-                <Icon icon={TbApi} description="REST APIs" />
-                <Icon icon={SiSocketdotio} description="Socket.IO" />
+                <Icon {...technologies.kafka} />
+                <Icon {...technologies.rest} />
+                <Icon {...technologies.socketio} />
               </div>
             </div>
 
             <div className="mt-6">
               <Badge tag="Cloud & DevOps" color={badgeColor.indigo} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={SiDocker} description="Docker" />
-                <Icon icon={SiKubernetes} description="Kubernetes" />
-                <Icon icon={SiLinux} description="Linux" />
-                <Icon icon={TbBrandAzure} description="Microsoft Azure" />
-                <Icon icon={VscAzureDevops} description="Azure DevOps" />
-                <Icon icon={IoLogoGitlab} description="GitLab CI/CD" />
-                <Icon icon={IoLogoGithub} description="GitHub" />
+                <Icon {...technologies.docker} />
+                <Icon {...technologies.kubernetes} />
+                <Icon {...technologies.linux} />
+                <Icon {...technologies.azure} />
+                <Icon {...technologies.azuredevops} />
+                <Icon {...technologies.gitlab} />
+                <Icon {...technologies.github} />
               </div>
             </div>
 
             <div className="mt-6">
               <Badge tag="Testing & Software Quality" color={badgeColor.gray} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={SiSelenium} description="Selenium" />
-                <Icon icon={SiK6} description="k6" />
-                <Icon icon={TbChecklist} description="Automated Testing" />
-                <Icon icon={TbFlask} description="Test-Driven Development (TDD)" />
-                <Icon icon={TbShieldCheck} description="Software Security" />
-                <Icon icon={TbCode} description="Clean Code" />
+                <Icon {...technologies.selenium} />
+                <Icon {...technologies.k6} />
+                <Icon {...technologies.automatedtesting} />
+                <Icon {...technologies.tdd} />
+                <Icon {...technologies.security} />
+                <Icon {...technologies.cleancode} />
               </div>
             </div>
 
             <div className="mt-6">
               <Badge tag="Design" color={badgeColor.blue} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={SiFigma} description="Figma" />
-                <Icon icon={DiAtom} description="Atomic Design" />
-                <Icon icon={MdOutlineDesignServices} description="UI/UX Design" />
+                <Icon {...technologies.figma} />
+                <Icon {...technologies.atomicdesign} />
+                <Icon {...technologies.uiux} />
               </div>
             </div>
 
             <div className="mt-6">
               <Badge tag="Tools" color={badgeColor.green} />
               <div className="flex flex-wrap gap-2 mt-2">
-                <Icon icon={FaGitAlt} description="Git" />
-                <Icon icon={SiSourcetree} description="SourceTree" />
-                <Icon icon={SiSap} description="SAP Business One" />
-                <Icon icon={SiGnubash} description="Bash" />
+                <Icon {...technologies.git} />
+                <Icon {...technologies.sourcetree} />
+                <Icon {...technologies.sap} />
+                <Icon {...technologies.bash} />
               </div>
             </div>
           </div>
